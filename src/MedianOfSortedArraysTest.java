@@ -21,17 +21,17 @@ public class MedianOfSortedArraysTest {
 
     @Test
     public void testEmpty() {
-        test(new ArrayList<Long>(), new ArrayList<Long>());
+        test(new ArrayList<>(), new ArrayList<Long>());
     }
 
     @Test
     public void testFirstEmpty() {
-        test(new ArrayList<Long>(), new ArrayList<Long>(List.of(new Long[]{1L, 2L, 3L})));
+        test(new ArrayList<>(), new ArrayList<Long>(List.of(new Long[]{1L, 2L, 3L})));
     }
 
     @Test
     public void testSecondEmpty() {
-        test(new ArrayList<Long>(List.of(new Long[]{4L, 5L})), new ArrayList<Long>());
+        test(new ArrayList<>(List.of(new Long[]{4L, 5L})), new ArrayList<Long>());
     }
 
     @Test
