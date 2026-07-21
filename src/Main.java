@@ -1,6 +1,6 @@
 
 
-public static void main(String[] args) {
+void main() {
     int [] odds = new int[] { 1, 3, 5, 7, 9, 11},
             evens = new int[] { 2 , 4, 6, 8};
 
