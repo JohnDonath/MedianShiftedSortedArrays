@@ -1,4 +1,3 @@
-import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 
@@ -123,7 +122,7 @@ public class MedianOfSortedArrays implements MedianSortedArrays {
 
 interface MedianSortedArrays {
     // Brute force implementation
-    public static Long medianSortedArrays(List<Long> array1, List<Long> array2) {
+    static Long medianSortedArrays(List<Long> array1, List<Long> array2) {
         if ((array1 == null || array1.isEmpty()) && (array2 == null || array2.isEmpty()))
             return 0L;
         else if (array1 == null || array1.isEmpty())
